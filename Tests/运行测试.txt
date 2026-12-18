@@ -1,0 +1,10 @@
+在 Mac 终端，在 BeatFlash 目录中运行：
+
+swiftc BeatFlash/BeatDetector.swift Tests/main.swift -o /tmp/beatflash-tests
+/tmp/beatflash-tests BeatFlash/Demo.wav
+
+真机检查：
+1. 保持「iPhone 背面闪光灯」关闭。选「演示」并开始，能听到 12 个鼓点，同时节拍计数增加，播放完自动停止。
+2. 选「麦克风」，授权后让旁边的音箱播放节奏鲜明的音乐；静音时计数不应持续增加。若有明显漏拍，停止后提高灵敏度。
+3. 选「音频文件」，从「文件」导入本地 MP3、M4A 或 WAV，确认播放和节拍指示一起运行。
+4. 在合适环境下开启背面闪光灯，确认后先试「演示」。随时点「停止」、锁屏或离开 App，灯应熄灭；回到 App 不会自动开始。
