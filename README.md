@@ -1,11 +1,3 @@
-# iPhone projects
-
-| Project | What it does |
-| --- | --- |
-| [BeatFlash](#beatflash) | Follow music with the iPhone rear light |
-| [SheetTwin](SheetTwin/) | Convert a photographed table into an Excel workbook |
-| [PawArchive](PawArchive/) | Keep pet records and scan vaccination documents |
-
 # BeatFlash
 
 BeatFlash detects beats on an iPhone and can pulse the rear light in time with the music. Use the microphone for nearby speakers, import a local audio file, or try the bundled drum demo. Audio processing runs on the device.
